@@ -1,7 +1,7 @@
 # AER Adaptive Gait —— Go2 真机部署包
 
 部署 **学生策略** `distilled_policy.pt`（57维 GRU，训练时去掉了特权观测，
-已通过 MuJoCo 平地+楼梯验证）。
+已通过 MuJoCo 平地验证）。
 
 ## 文件
 - `distilled_policy.pt` —— 部署用策略（TorchScript）
